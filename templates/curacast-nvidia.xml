@@ -9,15 +9,15 @@
   <Privileged>false</Privileged>
   <Support>https://curacast.tv/support</Support>
   <Project>https://curacast.tv</Project>
-  <Overview>Curacast™ turns your Plex, Jellyfin or Emby library into always-on live TV channels with a real schedule and programme guide. It appears to Plex as an HDHomeRun tuner, and serves M3U and XMLTV for any IPTV client.&#xD;
+  <Overview>Curacast™ turns your Plex, Jellyfin or Emby library into always-on live TV channels with a real schedule and program guide. It appears to Plex as an HDHomeRun tuner, and serves M3U and XMLTV for any IPTV client.&#xD;
 &#xD;
-What it does differently: channels do not drop the viewer at the join between two programmes, an in-progress programme can be restarted from the beginning, and what you watch on a channel goes back to your media server watch history. Named accounts with roles from first run, and the database and your stored server tokens are encrypted at rest.&#xD;
+What it does differently: channels do not drop the viewer at the join between two programs, an in-progress program can be restarted from the beginning, and what you watch on a channel goes back to your media server watch history. Named accounts with roles from first run, and the database and your stored server tokens are encrypted at rest.&#xD;
 &#xD;
 Channels are managed from the Curacast web UI on port 8000. FFmpeg is bundled in the image, which carries the NVENC encoders.&#xD;
 &#xD;
 This is the same image as the standard template, run with the NVIDIA runtime. It needs the Nvidia Driver plugin installed, and your GPU's UUID in NVIDIA_VISIBLE_DEVICES -- copy it from the plugin's page. Set the encoder to NVENC in Curacast under Settings, FFmpeg.&#xD;
 &#xD;
-Licensing: free for 14 days on up to 2 channels, then a subscription removes the limit. When the trial ends your channels are kept but stop playing until a licence is activated. A programme already playing is never cut off part-way through.</Overview>
+Licensing: free for 14 days on up to 2 channels, then a subscription removes the limit. When the trial ends your channels are kept but stop playing until a licence is activated. A program already playing is never cut off part-way through.</Overview>
   <Changes>
 ### 2.10.1
 Corrections to the in-app security page.
@@ -26,7 +26,7 @@ Corrections to the in-app security page.
 A slot holding several shows can now rotate them, so each comes round about as often as the next, instead of a long-running series taking most of the evening. The schedule editor shows how often each show in a slot will actually air.
 
 ### 2.9.0
-Channels can keep all their programmes in one sound format, so the viewer is not dropped at the join between two shows. A viewer content rating limit now applies everywhere. Weekly schedules keep a full week of programming ahead.
+Channels can keep all their programs in one sound format, so the viewer is not dropped at the join between two shows. A viewer content rating limit now applies everywhere. Weekly schedules keep a full week of programming ahead.
 
 ### 2.8.0
 Day-of-week time slots, so weekdays at 6pm is a single slot. A dayparted channel that drifts off its hours rejoins them on its own.
@@ -43,13 +43,13 @@ Licensing, and a watchdog for a media server that goes slow rather than silent.
   <CPUset/>
   <DonateText/>
   <DonateLink/>
-  <Description>Curacast turns your Plex, Jellyfin or Emby library into always-on live TV channels with a real schedule and programme guide. It appears to Plex as an HDHomeRun tuner, and serves M3U and XMLTV for any IPTV client.&#xD;
+  <Description>Curacast turns your Plex, Jellyfin or Emby library into always-on live TV channels with a real schedule and program guide. It appears to Plex as an HDHomeRun tuner, and serves M3U and XMLTV for any IPTV client.&#xD;
 &#xD;
 Channels are managed from the Curacast web UI on port 8000. FFmpeg is bundled in the image, which carries the NVENC encoders.&#xD;
 &#xD;
 This is the same image as the standard template, run with the NVIDIA runtime. It needs the Nvidia Driver plugin installed, and your GPU's UUID in NVIDIA_VISIBLE_DEVICES -- copy it from the plugin's page. Set the encoder to NVENC in Curacast under Settings, FFmpeg.&#xD;
 &#xD;
-Licensing: free for 14 days on up to 2 channels, then a subscription removes the limit. When the trial ends your channels are kept but stop playing until a licence is activated. A programme already playing is never cut off part-way through.</Description>
+Licensing: free for 14 days on up to 2 channels, then a subscription removes the limit. When the trial ends your channels are kept but stop playing until a licence is activated. A program already playing is never cut off part-way through.</Description>
   <Networking>
     <Mode>host</Mode>
     <Publish>

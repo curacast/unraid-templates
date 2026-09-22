@@ -1,7 +1,7 @@
 # Curacast — Unraid Community Applications templates
 
 Container templates for [Curacast™](https://curacast.tv), which turns a Plex,
-Jellyfin or Emby library into 24/7 live TV channels with a real programme guide.
+Jellyfin or Emby library into 24/7 live TV channels with a real program guide.
 
 This repository exists so Unraid's **Community Applications** can read the
 template. It holds no source code — Curacast itself is closed source.

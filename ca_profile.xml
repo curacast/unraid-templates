@@ -19,9 +19,9 @@ activated. A program already playing is never cut off part-way through.
 Support: [curacast.tv/support](https://curacast.tv/support) or
 support@inertiatechgroup.com
   </Profile>
-  <Icon>https://curacast.tv/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/curacast/unraid-templates/main/images/shared-icon-icon.png</Icon>
   <WebPage>https://curacast.tv</WebPage>
-  <Photo>https://curacast.tv/img/guide.png</Photo>
-  <Photo>https://curacast.tv/img/channels.png</Photo>
-  <Photo>https://curacast.tv/img/settings.png</Photo>
+  <Photo>https://raw.githubusercontent.com/curacast/unraid-templates/main/images/maintainer-photo.png</Photo>
+  <Photo>https://raw.githubusercontent.com/curacast/unraid-templates/main/images/maintainer-photo-2.png</Photo>
+  <Photo>https://raw.githubusercontent.com/curacast/unraid-templates/main/images/maintainer-photo-3.png</Photo>
 </CommunityApplications>

@@ -41,7 +41,7 @@ Licensing, and a watchdog for a media server that goes slow rather than silent.
   <Category>MediaApp-Video MediaServer-Video Tools-Utilities</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/curacast/unraid-templates/main/templates/curacast.xml</TemplateURL>
-  <Icon>https://curacast.tv/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/curacast/unraid-templates/main/images/shared-icon-icon.png</Icon>
   <ExtraParams></ExtraParams>
   <PostArgs/>
   <CPUset/>
